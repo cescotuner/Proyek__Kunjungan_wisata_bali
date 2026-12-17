@@ -2,7 +2,7 @@
 
 BIFP-243 Akuisisi dan Manajemen Data · Program Studi Informatika INSTIKI
 Dosen: Dr. I Gede Totok Suryawan, S.Kom., M.T. · @igets.suryawan
-Nma: Francesco Nera Alfi Nanggor
+Nama: Francesco Nera Alfi Nanggor
 NIM: 2501010174
 Kelas: IF-F
 
